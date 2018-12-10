@@ -7,7 +7,11 @@ Open Prio High to finalize:
 
 - Make toArray() and fromArray() work with complex collections (and count > 0)
 - Add tests for validation
-- Implement serialize() deserialize() methods (using Json as intermediate?)
+- Implement serialize() deserialize() methods (using Json as intermediate?) for deep and complex arrays/objects
+
+### Union types
+Do we want to support union types: `string|int`/`string|int[]` etc?
+Currently one would just use `mixed`. But it could be easily added.
 
 ### refactor
 Do we need to split the Builder more cleanly? into parsing and validation?
