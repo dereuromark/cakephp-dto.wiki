@@ -111,6 +111,7 @@ Do we want that?
 $field = $myDto->field('my_field', $myDto::TYPE_DASHED); // gives us myField
 $myDto->$field // gives us the value
 ```
+Also maybe isset() check could be resolved here - doesnt need the get($field), has($field) checks above then, but also still would need `set($field)` or `with($field)` for setting.
 
 ### ignoreMissing
 Should this be disabled by default instead for usability? 
