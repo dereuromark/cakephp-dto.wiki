@@ -21,6 +21,7 @@ Would make it a lot cleaner IMO if those would come in from the parse() result.
 
 ### bool xml keys
 Do we want them to be renamed to `is...` pattern? `isImmutable`, `isAssociative`, `isCollection` etc?
+With a DTO for our internal fields, this would easily be resolved with it.
 
 ### get($field), set($field), has($field)
 If you have the keys, single lookups via these convenience methods could be useful, compared to the manual inflection to find the method name.
