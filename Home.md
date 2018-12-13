@@ -34,11 +34,6 @@ Do we semantically make a difference here?
 - `array` => no collection/list, but simple setter/getter (nullable)
 - `[]` is a collection/list with adding etc (not nullable) - but e.g. `int[]` also isnt right now.. 
 
-### ArrayAccess
-You can do `$myDto['fieldName']` right now.
-
-- Do we annotate it or remove this feature?
-
 ### Property
 
 Annotated as `@property-read int $id` one could implement __...() methods and read, write access this way.
@@ -52,9 +47,12 @@ $myDto->$field // gives us the value
 ```
 Also maybe isset() check could be resolved here - doesnt need the get($field), has($field) checks above then, but also still would need `set($field)` or `with($field)` for setting.
 
-### ignoreMissing
-Should this be disabled by default instead for usability? 
-The current one is just for being strict here.
+### ArrayAccess
+You can do `$myDto['fieldName']` right now.
+
+Do we annotate it or remove this feature?
+I am for removing in favor of the above property access as that one is also annotatable - this one is not..
+
 
 ### serialize
 should we remove the interface for immutable? not really true as non static method (clones anyway).
