@@ -9,10 +9,6 @@ Open Prio High to finalize:
 - Add tests for validation
 - Implement serialize() deserialize() methods (using Json as intermediate?) for deep and complex arrays/objects
 
-### Union types
-Do we want to support union types: `string|int`/`string|int[]` etc?
-Currently one would just use `mixed`. But it could be easily added.
-
 ### refactor
 Do we need to split the Builder more cleanly? into parsing and validation?
 also, the building could be done with a stack of parsers, to have a more clear way of processing.
@@ -23,16 +19,6 @@ Do we want to use DTOs or some objects instead of arrays inside Builder?
 
 Would make it a lot cleaner IMO if those would come in from the parse() result.
 
-### bool xml keys
-Do we want them to be renamed to `is...` pattern? `isImmutable`, `isAssociative`, `isCollection` etc?
-With a DTO for our internal fields, this would easily be resolved with it.
-
-### array vs []
-Right now only `array` is allowed and is a not collection itself
-
-Do we semantically make a difference here?
-- `array` => no collection/list, but simple setter/getter (nullable)
-- `[]` is a collection/list with adding etc (not nullable) - but e.g. `int[]` also isnt right now.. 
 
 ### Property
 
@@ -54,6 +40,17 @@ Do we annotate it or remove this feature?
 I am for removing in favor of the above property access as that one is also annotatable - this one is not..
 
 
+### bool xml keys
+Do we want them to be renamed to `is...` pattern? `isImmutable`, `isAssociative`, `isCollection` etc?
+With a DTO for our internal fields, this would easily be resolved with it.
+
+### array vs []
+Right now only `array` is allowed and is a not collection itself
+
+Do we semantically make a difference here?
+- `array` => no collection/list, but simple setter/getter (nullable)
+- `[]` is a collection/list with adding etc (not nullable) - but e.g. `int[]` also isnt right now.. 
+
 ### serialize
 should we remove the interface for immutable? not really true as non static method (clones anyway).
 
@@ -61,7 +58,3 @@ should we remove the interface for immutable? not really true as non static meth
 you can see from the shell setup, that Cake really is missing some factory or DI system
 manually creating them on the fly inside communication layer is just annoying.
 not sure what we could do here.
-
-### associative collections
-also add enum implementations?
-I feel like an Enum would also be a VO (Value Object) instead.
