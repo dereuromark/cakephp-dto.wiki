@@ -15,7 +15,7 @@ also, the building could be done with a stack of parsers, to have a more clear w
 
 Do we want to use DTOs or some objects instead of arrays inside Builder?
 
-    Definitions => Definition
+    Definitions DTO => Definition DTO collection
 
 Would make it a lot cleaner IMO if those would come in from the parse() result.
 
