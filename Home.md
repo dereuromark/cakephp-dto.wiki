@@ -40,10 +40,6 @@ Do we annotate it or remove this feature?
 I am for removing in favor of the above property access as that one is also annotatable - this one is not..
 
 
-### bool xml keys
-Do we want them to be renamed to `is...` pattern? `isImmutable`, `isAssociative`, `isCollection` etc?
-With a DTO for our internal fields, this would easily be resolved with it.
-
 ### array vs []
 Right now only `array` is allowed and is a not collection itself
 
@@ -51,8 +47,10 @@ Do we semantically make a difference here?
 - `array` => no collection/list, but simple setter/getter (nullable)
 - `[]` is a collection/list with adding etc (not nullable) - but e.g. `int[]` also isnt right now.. 
 
+`mixed[]` would still not be allowed for consistency reasons (as it is the same as `array` or `[]`) respectively.
+
 ### serialize
-should we remove the interface for immutable? not really true as non static method (clones anyway).
+should we remove the interface for immutable? not really true as non-static method (clones anyway).
 
 ### missing DI/factory
 you can see from the shell setup, that Cake really is missing some factory or DI system
