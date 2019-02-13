@@ -20,26 +20,6 @@ Do we want to use DTOs or some objects instead of arrays inside Builder?
 Would make it a lot cleaner IMO if those would come in from the parse() result.
 
 
-### Property
-
-Annotated as `@property-read int $id` one could implement __...() methods and read, write access this way.
-Do we want that?
-
-- Do we need a field() method exposed to transform under_score or dashed-case into camelBacked?
-
-```
-$field = $myDto->field('my_field', $myDto::TYPE_DASHED); // gives us myField
-$myDto->$field // gives us the value
-```
-Also maybe isset() check could be resolved here - doesnt need the get($field), has($field) checks above then, but also still would need `set($field)` or `with($field)` for setting.
-
-### ArrayAccess
-You can do `$myDto['fieldName']` right now.
-
-Do we annotate it or remove this feature?
-I am for removing in favor of the above property access as that one is also annotatable - this one is not..
-
-
 ### array vs []
 Right now only `array` is allowed and is a not collection itself
 
