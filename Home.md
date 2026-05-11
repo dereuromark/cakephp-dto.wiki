@@ -4,7 +4,8 @@
 | --- | --- | --- | --- |
 | 0.x [EOL] | cake3 | 3.x | PHP 5.6 |
 | 1.x | cake4 | 4.x | PHP 7.2 |
-| 2.x | master | 5.x | PHP 8.1 |
+| 2.x [EOL] | (tags) | 5.x | PHP 8.1 |
+| 3.x | master | 5.x | PHP 8.2 |
 
 ## Mark
 
