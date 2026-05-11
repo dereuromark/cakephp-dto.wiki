@@ -6,12 +6,6 @@
 | 1.x | cake4 | 4.x | PHP 7.2 |
 | 2.x | master | 5.x | PHP 8.1 |
 
-## TODOs
-
-- Provide a PHP generic lib, and this as wrapper around it for CakePHP? (`dereuromark/dto` as Dto and `dereuromark/cakephp-dto` CakeDto)
-- When PHP 7.4 introduces typed properties, we can remove the doc blocks and type the properties with the new, built-in syntax.
-
-
 ## Mark
 
 Open Prio High to finalize:
